@@ -21,4 +21,4 @@ Open in Android Studio or build with Gradle:
 
 ## License
 
-Licensed under the [MIT License](LICENSE) — Copyright (c) 2026 Elvan Parthasarathy.
+Licensed under the [Apache License 2.0](LICENSE) (see [NOTICE](NOTICE) for required attribution) — Copyright (c) 2026 Elvan Parthasarathy.
